@@ -337,7 +337,7 @@ jobs:
           cp "release/Uni-$v-arm64.dmg" release/Uni.dmg
           cp "release/Uni-$v-x64.dmg" release/Uni-intel.dmg
 
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: mac-release
           path: |
@@ -413,7 +413,7 @@ jobs:
         run: |
           v=$(node -p "require('./package.json').version")
           cp "release/Uni-$v-setup.exe" release/Uni-setup.exe
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: windows-release
           path: |
@@ -501,7 +501,7 @@ jobs:
           cp "release/Uni-$v-amd64.deb" release/Uni-amd64.deb
           cp "release/Uni-$v-x86_64.AppImage" release/Uni.AppImage
           (cd release && sha256sum Uni-$v-amd64.deb Uni-$v-x86_64.AppImage > SHA256SUMS-ubuntu-x64.txt)
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: linux-release
           path: |
